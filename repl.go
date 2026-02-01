@@ -12,7 +12,7 @@ import (
 type config struct {
 	pokeapiClient    pokeapi.Client
 	nextLocationsURL *string
-	prevLocationsUrl *string
+	prevLocationsURL *string
 }
 
 type cliCommand struct {
