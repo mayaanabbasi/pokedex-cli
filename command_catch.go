@@ -23,9 +23,10 @@ func commandCatch(cfg *config, args ...string) error {
 	canCatch := pokemon.BaseExperience-chance < 40
 	if canCatch {
 		fmt.Println(pokemon.Name, "was caught!")
-	} else {
-		fmt.Println(pokemon.Name, "escaped!")
+		cfg.caughtPokemon[pokemon.Name] = pokemon
+		return nil
 	}
 
+	fmt.Println(pokemon.Name, "escaped!")
 	return nil
 }
